@@ -28,14 +28,6 @@ from siren.game import GameClock, Simulator
 from siren.store import Store
 from siren.ws import Hub
 
-from fastapi import FastAPI
- 
-app = FastAPI()
- 
-@app.get("/")
-def read_root():
-    return {"Python": "on Vercel"}
-
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DB = REPO_ROOT / ".sandbox" / "data" / "siren.sqlite"
 DEFAULT_GAME_DB = REPO_ROOT / ".sandbox" / "data" / "game.sqlite"
